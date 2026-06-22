@@ -1,0 +1,12 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "revlog-web",
+      "runtimeExecutable": "C:\\Users\\eunch\\OneDrive\\Desktop\\0_Revlog\\1_Code\\revlog\\run_web.bat",
+      "runtimeArgs": [],
+      "port": 8099,
+      "autoPort": false
+    }
+  ]
+}
