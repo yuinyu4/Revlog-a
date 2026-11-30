@@ -20,3 +20,4 @@ tags:
 - 되돌릴 수 있는 결정과 되돌리기 어려운 결정을 구분한다.
 
 - [[../03_DECISION/2026-06-20-flutter-project-location|Flutter 프로젝트 위치 결정]]
+- [[../03_DECISION/2026-11-30-dots-research-sourcing|dots 조사 출처 정책 결정]]

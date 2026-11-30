@@ -16,10 +16,12 @@ REVLOG 작업 기록의 메인 MOC(Map of Content)다.
 - [[DECISION_INDEX|Decision Index]]
 - [[TEST_INDEX|Test Index]]
 - [[TIMELINE_INDEX|Timeline Index]]
+- [[RESEARCH_INDEX|Research Index]]
 - [[../10_AI_WORKFLOW/WORK_RULES|AI Workflow Rules]]
 
 ## 최근 작업
 
+- [[../01_DAILY/2026-11-30|2026-11-30 작업 로그]] — OpenAI dots 조사
 - [[../01_DAILY/2026-06-19|2026-06-19 작업 로그]]
 
 ## 폴더 역할
@@ -35,4 +37,5 @@ REVLOG 작업 기록의 메인 MOC(Map of Content)다.
 - `08_BUGFIX`: 버그 수정 기록
 - `09_REFACTOR`: 리팩터링 기록
 - `10_AI_WORKFLOW`: AI 작업 규칙과 진행 방식
+- `11_RESEARCH`: 외부 제품·기술 조사
 - `99_RELEASE`: 릴리즈 노트
